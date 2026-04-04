@@ -1,0 +1,34 @@
+# Docker builds should exclude local runtime artifacts
+
+# Development
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.git/
+
+# Models & datasets (built in Docker, not needed)
+final_models/
+X.npy
+Y.npy
+bidmc/
+mit_bih/
+
+# Database & runtime
+frontend/backend/ecg_monitor.db
+frontend/backend/logs/
+frontend/backend/reports/
+demo_device_queue/
+
+# Local config
+.env*
+!.env.example
+frontend/backend/config.json
+
+# Archived
+archived_cleanup_*/
+
+# Build artifacts
+build/
+dist/
+*.spec

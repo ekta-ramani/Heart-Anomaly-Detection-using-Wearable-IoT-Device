@@ -1,0 +1,52 @@
+# Python cache/artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Build and package outputs
+build/
+dist/
+*.spec
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Runtime/local app data
+frontend/backend/ecg_monitor.db
+frontend/backend/logs/
+frontend/backend/reports/
+demo_device_queue/
+
+# Local email config and secrets
+frontend/backend/config.json
+.env
+.env.*
+!.env.example
+
+# Large local datasets/artifacts (keep out of GitHub repo)
+X.npy
+Y.npy
+bidmc/
+mit_bih/
+final_models/
+
+# Local cleanup archives and temp outputs
+archived_cleanup_*/
+check_report_*.pdf
+live_report_*.pdf
