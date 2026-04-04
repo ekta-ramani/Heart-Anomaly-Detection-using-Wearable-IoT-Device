@@ -2,8 +2,7 @@
 
 A production-ready ECG/PPG analysis system for real-time cardiac anomaly detection using transformer-based deep learning models, with edge deployment support.
 
-**Status:** ✅ Fully operational | **Latest:** IST timezone, SMTP email alerts, GitHub-safe  
-**Python:** 3.8+ | **License:** MIT
+**Status:** ✅ Fully operational | **Latest:** IST timezone, SMTP email alerts
 
 ---
 
